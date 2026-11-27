@@ -17,14 +17,33 @@ ROUTES = frozenset({
 })
 
 
+class ConfigurationError(Exception):
+    """Public, value-free setup guidance."""
+
+
+def required_setting(name):
+    value = os.environ.get(name, '')
+    if not value:
+        raise ConfigurationError(name + ' is missing from this deployment.')
+    return value
+
+
 @lru_cache(maxsize=1)
 def configured_app():
-    access = os.environ["DEMO_ACCESS_PASSWORD"]
-    officer = os.environ["DEMO_OFFICER_PASSWORD"]
-    signing_key = bytes.fromhex(os.environ["BAUCHI_SIGNING_KEY"])
-    if min(len(access), len(officer)) < 16 or access == officer or len(signing_key) != 32:
-        raise ValueError("Invalid private demo configuration")
-    workspace = PostgresWorkspace(os.environ["DATABASE_URL"], officer, signing_key)
+    access = required_setting("DEMO_ACCESS_PASSWORD")
+    officer = required_setting("DEMO_OFFICER_PASSWORD")
+    for name, password in (("DEMO_ACCESS_PASSWORD", access), ("DEMO_OFFICER_PASSWORD", officer)):
+        if len(password) < 16:
+            raise ConfigurationError(name + " must have at least 16 characters.")
+    if access == officer:
+        raise ConfigurationError("The reviewer and officer passwords must be different.")
+    try:
+        signing_key = bytes.fromhex(required_setting("BAUCHI_SIGNING_KEY"))
+    except ValueError:
+        signing_key = b""
+    if len(signing_key) != 32:
+        raise ConfigurationError("BAUCHI_SIGNING_KEY must contain 64 hexadecimal characters. Paste the command output into Vercel.")
+    workspace = PostgresWorkspace(required_setting("DATABASE_URL"), officer, signing_key)
     encoded = base64.b64encode(("demo:" + access).encode()).decode("ascii")
     return make_wsgi_application(SimpleNamespace(workspace=workspace, expected_auth=fingerprint("Basic " + encoded)))
 
@@ -39,6 +58,9 @@ def app(environ, start_response):
     try:
         dispatch = configured_app()
         return dispatch({**environ, "PATH_INFO": path}, start_response)
+    except ConfigurationError as exc:
+        print("Bauchi Vercel configuration:", str(exc), flush=True)
+        return error(start_response, "503 Service Unavailable", str(exc))
     except Exception as exc:
         # Never log connection strings, request bodies or credentials.
         print("Bauchi Vercel request unavailable:", type(exc).__name__, flush=True)
