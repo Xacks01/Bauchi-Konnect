@@ -128,7 +128,53 @@ def retrieve(question):
     return [row for row in ranked if words.intersection(row['terms'])][:4]
 
 
+COURTESY_INTENTS = {
+    'greeting': {
+        'hi', 'hello', 'hey', 'hi there', 'hello there', 'hello bauchi connect',
+        'good morning', 'good afternoon', 'good evening', 'sannu', 'salama',
+        'assalamu alaikum', 'assalamu alaykum', 'ina kwana', 'ina wuni', 'barka da safiya',
+        'barka da rana', 'barka da yamma',
+    },
+    'wellbeing': {'how are you', 'how are you doing', 'hello how are you', 'hi how are you', 'yaya kake', 'yaya kike', 'lafiya lau'},
+    'thanks': {'thanks', 'thank you', 'thanks a lot', 'thank you very much', 'na gode', 'nagode', 'mun gode'},
+    'help': {
+        'help', 'can you help me', 'what can you do', 'how can you help', 'who are you',
+        'what can i ask', 'how does this work', 'taimako', 'me za ka iya yi', 'ta yaya za ka taimaka',
+    },
+}
+COURTESY_REPLIES = {
+    'greeting': {
+        'en': 'Hello! I’m the Bauchi Connect service assistant. How can I help you today?',
+        'ha': 'Sannu! Ni ne mataimakin ayyukan jama’a na Bauchi Connect. Ta yaya zan taimaka?',
+    },
+    'wellbeing': {
+        'en': 'I’m here and ready to help. Do you have a question about a public service or a report?',
+        'ha': 'Ina nan don taimakawa. Kana da tambaya game da aikin jama’a ko rahoto?',
+    },
+    'thanks': {
+        'en': 'You’re welcome! If you have another question about a public service, just ask.',
+        'ha': 'Babu komai! Idan kana da wata tambaya game da ayyukan jama’a, ka tambaya.',
+    },
+    'help': {
+        'en': 'I can help you find public-service guidance, learn how to submit a report, or track a request. Tell me what you need.',
+        'ha': 'Zan iya taimaka maka ka samu bayanin ayyukan jama’a, ka kai rahoto, ko ka duba ci gaban rahoto. Faɗi abin da kake buƙata.',
+    },
+}
+
+
+def courtesy_reply(question, language):
+    # Match complete messages so greetings cannot hide a substantive request.
+    phrase = ' '.join(re.findall(r'[^\W_]+', question.casefold()))
+    for intent, phrases in COURTESY_INTENTS.items():
+        if phrase in phrases:
+            return COURTESY_REPLIES[intent][language]
+    return None
+
+
 def assistant(provider, question, language):
+    reply = courtesy_reply(question, language)
+    if reply:
+        return {'mode': 'offline', 'decision': 'answer', 'reply': reply, 'sources': [], 'metrics': {}}
     records = retrieve(question)
     decision = 'answer' if records else 'abstain'
     topic = 'none'

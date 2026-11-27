@@ -16,7 +16,7 @@ from http.cookies import SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from engine import ProviderError, ROOT, assistant, configured_provider, interpret
+from engine import ProviderError, ROOT, assistant, configured_provider, courtesy_reply, interpret
 from jurisdiction import ACTIVITIES, OUTCOMES, fictional_examples, load_register
 
 STATUSES = ['Received', 'In progress', 'Resolved']
@@ -375,7 +375,8 @@ class Handler(BaseHTTPRequestHandler):
         else:
             question = field(data,'question',350)
             try:
-                result = assistant(ws.model_slot(),question,language)
+                provider = None if courtesy_reply(question, language) else ws.model_slot()
+                result = assistant(provider,question,language)
             except ProviderError:
                 result = assistant(None,question,language)
                 result['mode'] = 'unavailable'
