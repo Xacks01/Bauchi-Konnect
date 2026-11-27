@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: bauchi-konnect-demo
+    runtime: python
+    plan: starter
+    numInstances: 1
+    autoDeployTrigger: "off"
+    buildCommand: python -m compileall -q hosted.py server.py engine.py jurisdiction.py
+    startCommand: python hosted.py
+    healthCheckPath: /healthz
+    disk:
+      name: bauchi-demo-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DATABASE
+        value: /var/data/demo.sqlite
+      - key: PYTHON_VERSION
+        value: '3.13.11'
+      - key: DEMO_ACCESS_PASSWORD
+        sync: false
+      - key: DEMO_OFFICER_PASSWORD
+        sync: false
