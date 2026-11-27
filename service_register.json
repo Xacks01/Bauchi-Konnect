@@ -1,0 +1,582 @@
+{
+  "revision": "bauchi-v3-jurisdiction-1",
+  "sources": {
+    "constitution": {
+      "title": "Constitution, section 7(5) and Fourth Schedule",
+      "section_7_url": "https://justice.gov.ng/wp-content/uploads/2020/09/Nigerian-Constitution.pdf",
+      "url": "https://sccr.gov.ng/?p=270",
+      "status": "published_primary_text"
+    },
+    "bauchi_local_government": {
+      "title": "Bauchi Local Government Establishment and Administration amendment",
+      "url": "https://bauchistate.gov.ng/wp-content/uploads/2021/06/Amended-Local-Government-Establishment-and-Administration-Law-2020.pdf",
+      "status": "reviewed_audit_amendment_not_operational_evidence",
+      "note": "The government URL says 2020; the legislative text names 2021 and concerns audit. Obtain the principal law, consolidated text and relevant instruments before approval."
+    },
+    "bauchi_sector_laws": {
+      "title": "Bauchi State policy and legislation directory",
+      "url": "https://www.bauchistate.gov.ng/services/policy/",
+      "status": "candidate_instruments_for_validation"
+    }
+  },
+  "services": [
+    {
+      "id": "environmental_sanitation",
+      "labels": {
+        "en": "Environmental sanitation",
+        "ha": "Tsaftar muhalli"
+      },
+      "description": "Refuse collection, illegal dumping and public bin maintenance.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(h)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "drainage_sewage",
+      "labels": {
+        "en": "Drainage and sewage",
+        "ha": "Magudanar ruwa da najasa"
+      },
+      "description": "Blocked drains and sewage overflow. Report immediate danger through emergency channels.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(f), 1(h)",
+        "state_instruments": [
+          {
+            "source": "bauchi_sector_laws",
+            "instrument": "Bauchi Gazette Water Law, applicability to be confirmed",
+            "status": "pending_clause_and_applicability_review"
+          }
+        ]
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "public_conveniences",
+      "labels": {
+        "en": "Public conveniences",
+        "ha": "Bayan-gidan jama’a"
+      },
+      "description": "Public toilets and sanitation facilities.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(e), 1(h)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "markets_commercial",
+      "labels": {
+        "en": "Markets and commercial facilities",
+        "ha": "Kasuwanni da wuraren kasuwanci"
+      },
+      "description": "Public market facilities, shops and kiosks.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(e), 1(k)(iii)",
+        "state_instruments": [
+          {
+            "source": "bauchi_sector_laws",
+            "instrument": "Registration of Occupation and Business Premises, applicability to be confirmed",
+            "status": "pending_clause_and_applicability_review"
+          }
+        ]
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "food_safety",
+      "labels": {
+        "en": "Food safety and hygiene",
+        "ha": "Amincin abinci da tsafta"
+      },
+      "description": "Report hygiene concerns at public food premises without personal details.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(e), 1(k)(iv)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": false
+    },
+    {
+      "id": "public_spaces",
+      "labels": {
+        "en": "Public spaces and amenities",
+        "ha": "Wuraren jama’a da ababen more rayuwa"
+      },
+      "description": "Parks, open spaces and non-transport public amenities. Ownership varies by asset.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(f)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "rates_licences",
+      "labels": {
+        "en": "Local rates and licences",
+        "ha": "Haraji da lasisin ƙaramar hukuma"
+      },
+      "description": "Ask about a local rate or licence. This form accepts no payments.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(b), 1(j), 1(k)(vi)",
+        "state_instruments": [
+          {
+            "source": "bauchi_sector_laws",
+            "instrument": "Bauchi State Tax Collection Harmonization and Consolidation Law 2020 and later amendments",
+            "status": "pending_clause_and_applicability_review"
+          }
+        ]
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "civil_administrative",
+      "labels": {
+        "en": "Civil and administrative services",
+        "ha": "Ayyukan rajista da gudanarwa"
+      },
+      "description": "General civil registration or administrative enquiries. Omit identity details.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(i)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": false
+    },
+    {
+      "id": "community_welfare",
+      "labels": {
+        "en": "Community welfare",
+        "ha": "Jin daɗin al’umma"
+      },
+      "description": "Enquiries about local welfare services. Omit identifying details.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(c)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": false
+    },
+    {
+      "id": "education_skills",
+      "labels": {
+        "en": "Education and skills",
+        "ha": "Ilimi da koyon sana’a"
+      },
+      "description": "Primary, adult or vocational education service enquiries.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 2(a)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "primary_healthcare",
+      "labels": {
+        "en": "Primary healthcare",
+        "ha": "Kiwon lafiya matakin farko"
+      },
+      "description": "Facilities and access enquiries. Omit patient details.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 2(c)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": false
+    },
+    {
+      "id": "agriculture_livelihoods",
+      "labels": {
+        "en": "Agriculture and livelihoods",
+        "ha": "Noma da hanyoyin samun abin rayuwa"
+      },
+      "description": "Agriculture support or livelihoods service enquiries. Programme ownership requires confirmation.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 2(b)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "water_hygiene",
+      "labels": {
+        "en": "Water and hygiene",
+        "ha": "Ruwa da tsafta"
+      },
+      "description": "Public water points and hygiene service problems. Water supply requires separate mandate confirmation.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(h), 2(d) if separately conferred",
+        "state_instruments": [
+          {
+            "source": "bauchi_sector_laws",
+            "instrument": "Bauchi Gazette Water Law",
+            "status": "pending_clause_and_applicability_review"
+          }
+        ]
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "street_addressing",
+      "labels": {
+        "en": "Street naming and addressing",
+        "ha": "Sanya sunayen tituna da lambobin gidaje"
+      },
+      "description": "Street names or house numbering. Road repair and traffic requests are excluded.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(g)",
+        "state_instruments": [
+          {
+            "source": "bauchi_sector_laws",
+            "instrument": "Bauchi State urban planning legislation, applicability to be confirmed",
+            "status": "pending_clause_and_applicability_review"
+          }
+        ]
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "service_feedback",
+      "labels": {
+        "en": "Government service feedback",
+        "ha": "Ra’ayi kan ayyukan gwamnati"
+      },
+      "description": "Feedback on an identifiable public service.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "No general assignment inferred; check programme mandate",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": false
+    },
+    {
+      "id": "other_uncertain",
+      "labels": {
+        "en": "Other or uncertain",
+        "ha": "Wata matsala ko rashin tabbas"
+      },
+      "description": "Use this if the service or its owner is unclear. Omit names and accusations.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "None inferred",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": false
+    }
+  ]
+}

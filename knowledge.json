@@ -1,0 +1,112 @@
+[
+  {
+    "id": "sanitation",
+    "title": "Waste and sanitation demo",
+    "status": "illustrative",
+    "source": "Bauchi Connect prototype workflow",
+    "last_verified": null,
+    "authority": "Council mandate awaiting confirmation",
+    "terms": [
+      "waste",
+      "bin",
+      "sorting",
+      "collection",
+      "garbage",
+      "shara",
+      "kwashe",
+      "dumping",
+      "sanitation"
+    ],
+    "en": "In this demo, describe missed waste collection or dumping, choose a ward and public landmark, and keep the tracking reference. The Council reporting procedure and authority still require validation.",
+    "ha": "A wannan gwajin, bayyana rashin kwashe shara ko zubar da ita, zaɓi mazaba da alamar wuri, sannan ajiye lambar rahoto. Har yanzu ana buƙatar tabbatar da tsarin hukuma."
+  },
+  {
+    "id": "tracking",
+    "title": "Prototype report tracking",
+    "status": "illustrative",
+    "source": "Bauchi Connect tracking workflow",
+    "last_verified": null,
+    "authority": "Prototype application",
+    "terms": [
+      "track",
+      "reference",
+      "status",
+      "lamba",
+      "lambar",
+      "matsayi",
+      "diddigi"
+    ],
+    "en": "Open Track a request and enter the private reference from your demo submission. Keep the reference private.",
+    "ha": "Buɗe Duba matsayin rahoto ka shigar da lambar sirrin rahotonka na gwaji. Kada ka raba lambar."
+  },
+  {
+    "id": "access",
+    "title": "Prototype accessibility",
+    "status": "illustrative",
+    "source": "Bauchi Connect interface",
+    "last_verified": null,
+    "authority": "Prototype application",
+    "terms": [
+      "language",
+      "hausa",
+      "english",
+      "voice",
+      "speech",
+      "harshe",
+      "murya",
+      "accessibility"
+    ],
+    "en": "Use the language menu to switch between English and Hausa. Voice support depends on the device. You can always type and edit your message.",
+    "ha": "Zaɓi Hausa ko Turanci a menu na harshe. Murya ta dogara da na’ura. Za ka iya rubuta ko gyara saƙonka."
+  },
+  {
+    "id": "jurisdiction",
+    "title": "Service register and funded scope",
+    "status": "awaiting_validation",
+    "source": "Bauchi Connect provisional service register and intervention scope",
+    "last_verified": null,
+    "authority": "Awaiting Council confirmation",
+    "terms": [
+      "roads",
+      "road",
+      "traffic",
+      "transport",
+      "drainage",
+      "pothole",
+      "hanya",
+      "magudana",
+      "flood",
+      "council",
+      "jurisdiction",
+      "pilot",
+      "licence",
+      "markets",
+      "education",
+      "welfare",
+      "election",
+      "campaigning",
+      "lobbying",
+      "transportation",
+      "addressing"
+    ],
+    "en": "The register lists several provisional municipal topics. Council ownership and procedures must be verified for the specific service and asset. Transportation, traffic management, road safety, electoral activities, campaigning and lobbying are outside the funded intervention.",
+    "ha": "Rajistar tana nuna batutuwan ayyukan ƙaramar hukuma na wucin gadi. Dole ne a tabbatar da hukuma da tsarin aiki na kowane wuri. Sufuri, kula da zirga-zirga, tsaron hanya, zaɓe, kamfen da neman tasiri ba sa cikin aikin."
+  },
+  {
+    "id": "emergency",
+    "title": "Nigeria emergency number",
+    "status": "verified_official",
+    "source": "https://ncc.gov.ng/media/836/view",
+    "last_verified": "2026-11-26",
+    "authority": "Nigerian Communications Commission",
+    "terms": [
+      "emergency",
+      "danger",
+      "fire",
+      "gaggawa",
+      "haɗari"
+    ],
+    "en": "If someone is in immediate danger, call Nigeria’s emergency number 112. This demo is for routine reports.",
+    "ha": "Idan akwai wanda ke cikin haɗari yanzu, kira lambar gaggawa ta Najeriya 112. Wannan gwajin na rahotannin yau da kullum ne."
+  }
+]

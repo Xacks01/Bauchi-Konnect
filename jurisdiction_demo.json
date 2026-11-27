@@ -1,0 +1,242 @@
+{
+  "services": [
+    {
+      "id": "public_conveniences",
+      "labels": {
+        "en": "Public conveniences",
+        "ha": "Bayan-gidan jama’a"
+      },
+      "description": "Public toilets and sanitation facilities.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(e), 1(h)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Synthetic demonstration only",
+      "service_owner": "Bauchi Local Government Council",
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [
+          "Dawaki"
+        ],
+        "assets": [
+          {
+            "ward": "Dawaki",
+            "name": "Fictional Cedar Market Toilet"
+          }
+        ]
+      },
+      "grant_eligibility": "eligible",
+      "verification_status": "fictional_verified",
+      "lifecycle": "active",
+      "jurisdiction": "direct_council",
+      "mandate_evidence": "Fictional mandate",
+      "council_procedure": "Fictional procedure",
+      "approval": {
+        "reference": "Fictional approval",
+        "approved_on": "2026-11-27",
+        "approved_by": "Fictional reviewer"
+      },
+      "referral": {
+        "recipient": "Fictional Water Utility",
+        "procedure": "Simulated referral only"
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "education_skills",
+      "labels": {
+        "en": "Education and skills",
+        "ha": "Ilimi da koyon sana’a"
+      },
+      "description": "Primary, adult or vocational education service enquiries.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 2(a)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Synthetic demonstration only",
+      "service_owner": "Bauchi Local Government Council",
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [
+          "Dawaki"
+        ],
+        "assets": [
+          {
+            "ward": "Dawaki",
+            "name": "Fictional Juniper Learning Centre"
+          }
+        ]
+      },
+      "grant_eligibility": "eligible",
+      "verification_status": "fictional_verified",
+      "lifecycle": "active",
+      "jurisdiction": "shared",
+      "mandate_evidence": "Fictional mandate",
+      "council_procedure": "Fictional procedure",
+      "approval": {
+        "reference": "Fictional approval",
+        "approved_on": "2026-11-27",
+        "approved_by": "Fictional reviewer"
+      },
+      "referral": {
+        "recipient": "Fictional Water Utility",
+        "procedure": "Simulated referral only"
+      },
+      "parties": [
+        "Bauchi Local Government Council",
+        "Fictional Education Authority"
+      ],
+      "photo_allowed": true
+    },
+    {
+      "id": "water_hygiene",
+      "labels": {
+        "en": "Water and hygiene",
+        "ha": "Ruwa da tsafta"
+      },
+      "description": "Public water points and hygiene service problems. Water supply requires separate mandate confirmation.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(h), 2(d) if separately conferred",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Synthetic demonstration only",
+      "service_owner": "Fictional Water Utility",
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [
+          "Dawaki"
+        ],
+        "assets": [
+          {
+            "ward": "Dawaki",
+            "name": "Fictional Baobab Water Point"
+          }
+        ]
+      },
+      "grant_eligibility": "referral_only",
+      "verification_status": "fictional_verified",
+      "lifecycle": "active",
+      "jurisdiction": "external_referral",
+      "mandate_evidence": "Fictional mandate",
+      "council_procedure": "Fictional procedure",
+      "approval": {
+        "reference": "Fictional approval",
+        "approved_on": "2026-11-27",
+        "approved_by": "Fictional reviewer"
+      },
+      "referral": {
+        "recipient": "Fictional Water Utility",
+        "procedure": "Simulated referral only"
+      },
+      "parties": [],
+      "photo_allowed": true
+    },
+    {
+      "id": "community_welfare",
+      "labels": {
+        "en": "Community welfare",
+        "ha": "Jin daɗin al’umma"
+      },
+      "description": "Enquiries about local welfare services. Omit identifying details.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "Fourth Schedule 1(c)",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": false
+    },
+    {
+      "id": "other_uncertain",
+      "labels": {
+        "en": "Other or uncertain",
+        "ha": "Wata matsala ko rashin tabbas"
+      },
+      "description": "Use this if the service or its owner is unclear. Omit names and accusations.",
+      "statutory_authority": {
+        "source": "constitution",
+        "reference": "None inferred",
+        "state_instruments": []
+      },
+      "operational_responsibility": "Undetermined for the specific service or asset",
+      "service_owner": null,
+      "geographic_coverage": {
+        "lga": "Bauchi",
+        "wards": [],
+        "assets": []
+      },
+      "grant_eligibility": "pending",
+      "verification_status": "unverified",
+      "lifecycle": "draft",
+      "jurisdiction": "unverified",
+      "mandate_evidence": null,
+      "council_procedure": null,
+      "approval": null,
+      "referral": {
+        "recipient": null,
+        "procedure": null
+      },
+      "parties": [],
+      "photo_allowed": false
+    }
+  ],
+  "examples": [
+    {
+      "title": "Fictional Cedar Market Toilet",
+      "service_id": "public_conveniences",
+      "ward": "Dawaki",
+      "location": "Fictional Cedar Market Toilet",
+      "description": "Public toilet taps are broken at the fictional Cedar Market."
+    },
+    {
+      "title": "Fictional Juniper Learning Centre",
+      "service_id": "education_skills",
+      "ward": "Dawaki",
+      "location": "Fictional Juniper Learning Centre",
+      "description": "The adult learning room at the fictional Juniper Centre is water damaged."
+    },
+    {
+      "title": "Fictional Baobab Water Point",
+      "service_id": "water_hygiene",
+      "ward": "Dawaki",
+      "location": "Fictional Baobab Water Point",
+      "description": "No water flows from the fictional Baobab public water point."
+    },
+    {
+      "title": "Fictional Acacia Hall",
+      "service_id": "community_welfare",
+      "ward": "Dawaki",
+      "location": "Fictional Acacia Hall",
+      "description": "Which institution operates the welfare desk at fictional Acacia Hall?"
+    },
+    {
+      "title": "Fictional Cedar Market",
+      "service_id": "other_uncertain",
+      "ward": "Dawaki",
+      "location": "Fictional Cedar Market",
+      "description": "Please repair the potholes at fictional Cedar Market."
+    }
+  ]
+}
