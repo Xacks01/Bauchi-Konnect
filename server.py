@@ -58,6 +58,8 @@ def enum(data, name, values):
 
 
 class Workspace:
+    duplicate_error = sqlite3.IntegrityError
+
     def __init__(self, db, password, provider=None, budget=30, secure=False, register=None):
         self.db, self.password, self.provider = db, password, provider
         self.register = register or load_register()
@@ -65,6 +67,9 @@ class Workspace:
         self.lock = threading.Lock()
         self.windows = defaultdict(deque)
         self.signing_key = secrets.token_bytes(32)
+        self.init_schema()
+
+    def init_schema(self):
         with self.connect() as connection:
             connection.executescript('''
                 CREATE TABLE IF NOT EXISTS cases (
@@ -171,9 +176,9 @@ class Workspace:
         with self.connect() as db:
             try:
                 db.execute('INSERT INTO used_reviews VALUES (?)', (digest(ticket),))
-            except sqlite3.IntegrityError as exc:
+            except self.duplicate_error as exc:
                 raise ValueError('This review has already been submitted. Check My reports.') from exc
-            db.execute('INSERT INTO cases VALUES (?,?,?)', (case_id, digest(token), json.dumps(record)))
+            db.execute('INSERT INTO cases(id,token_hash,record) VALUES (?,?,?)', (case_id, digest(token), json.dumps(record)))
             self.event(db, case_id, 'Demo resident', {'category':category, 'action':'created', 'decision':record['decision']})
         return {'reference':token, 'case':self.public(record)}
 
@@ -198,6 +203,10 @@ class Workspace:
             record['decision'] = self.decision(record,record['category'],confirmed=record.get('human_reviewed',False))
         return records
 
+    def case_for_update(self, db, case_id):
+        db.execute('BEGIN IMMEDIATE')
+        return db.execute('SELECT record FROM cases WHERE id=?', (case_id,)).fetchone()
+
     def update(self, data):
         case_id = field(data, 'id', 50)
         category = enum(data, 'category', self.register.intake_ids)
@@ -209,8 +218,7 @@ class Workspace:
         note = field(data, 'note', 500, required=False)
         internal = field(data, 'internal', 500, required=False)
         with self.connect() as db:
-            db.execute('BEGIN IMMEDIATE')
-            row = db.execute('SELECT record FROM cases WHERE id=?', (case_id,)).fetchone()
+            row = self.case_for_update(db, case_id)
             if not row:
                 raise ValueError('Demo case not found')
             record = json.loads(row['record'])

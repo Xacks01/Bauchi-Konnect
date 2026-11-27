@@ -1,0 +1,59 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "functions": {
+    "api/index.py": {
+      "excludeFiles": "{tests/**,baseline/**,eval/**}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/index?bauchi_path=/"
+    },
+    {
+      "source": "/healthz",
+      "destination": "/api/index?bauchi_path=/healthz"
+    },
+    {
+      "source": "/api/health",
+      "destination": "/api/index?bauchi_path=/api/health"
+    },
+    {
+      "source": "/api/service-register",
+      "destination": "/api/index?bauchi_path=/api/service-register"
+    },
+    {
+      "source": "/api/aggregates",
+      "destination": "/api/index?bauchi_path=/api/aggregates"
+    },
+    {
+      "source": "/api/officer/cases",
+      "destination": "/api/index?bauchi_path=/api/officer/cases"
+    },
+    {
+      "source": "/api/officer/login",
+      "destination": "/api/index?bauchi_path=/api/officer/login"
+    },
+    {
+      "source": "/api/officer/update",
+      "destination": "/api/index?bauchi_path=/api/officer/update"
+    },
+    {
+      "source": "/api/track",
+      "destination": "/api/index?bauchi_path=/api/track"
+    },
+    {
+      "source": "/api/cases",
+      "destination": "/api/index?bauchi_path=/api/cases"
+    },
+    {
+      "source": "/api/interpret",
+      "destination": "/api/index?bauchi_path=/api/interpret"
+    },
+    {
+      "source": "/api/chat",
+      "destination": "/api/index?bauchi_path=/api/chat"
+    }
+  ]
+}

@@ -52,6 +52,10 @@ def make_application(config_path):
     encoded = base64.b64encode(("demo:" + access).encode("utf-8")).decode("ascii")
     server = SimpleNamespace(workspace=workspace, expected_auth=fingerprint("Basic " + encoded))
 
+    return make_wsgi_application(server)
+
+
+def make_wsgi_application(server):
     def application(environ, start_response):
         handler = WsgiHandler(environ, server)
         method = environ["REQUEST_METHOD"]
