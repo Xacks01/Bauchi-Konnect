@@ -138,11 +138,12 @@ main { width:min(100%,var(--content)); margin:auto; padding:24px 24px 64px; min-
 .secondary:hover:not(:disabled) { background:#eaf3eb; }
 form { display:grid; gap:16px; min-width:0; }
 label { display:grid; gap:6px; min-width:0; font-size:.9rem; font-weight:650; }
-input,textarea,select { width:100%; min-width:0; max-width:100%; min-height:44px; padding:8px 11px; background:white; border:1px solid var(--control-line); border-radius:8px; font-size:1rem; }
+input,textarea,select { color:var(--ink); caret-color:var(--green); width:100%; min-width:0; max-width:100%; min-height:44px; padding:8px 11px; background:white; border:1px solid var(--control-line); border-radius:8px; font-size:1rem; }
 select { appearance:none; padding-right:29px; background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23495e53' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 8px center no-repeat; }
 #language { width:auto; font-size:.9rem; }
 textarea { min-height:110px; resize:vertical; }
 input:disabled,select:disabled,textarea:disabled { background-color:#f1f3f1; }
+input::placeholder,textarea::placeholder { color:var(--muted); opacity:1; }
 input::file-selector-button { border:0; padding:5px 8px; background:var(--soft); border-radius:5px; margin-right:8px; color:var(--deep); }
 .field-row,.report-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
 .notice { padding:12px 14px; background:#eaf3eb; border:1px solid #cfded0; border-radius:8px; overflow-wrap:anywhere; }
